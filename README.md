@@ -155,7 +155,7 @@ WHERE removes cancelled bookings before grouping, because WHERE filters single r
 
 ## Viva Video
 
-[Paste your viva video link here: [an unlisted YouTube video or a Google Drive link set to](https://drive.google.com/drive/u/1/folders/1amuExVEI5iqWQP6Levigqs0zGoJkIoup) "Anyone with the link"]
+[Paste your viva video link here: [Google Drive link set to](https://drive.google.com/drive/u/1/folders/1amuExVEI5iqWQP6Levigqs0zGoJkIoup) "Anyone with the link"]
 
 ---
 
